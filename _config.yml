@@ -22,12 +22,12 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # title of site appears in banner
 title: Le Veneri in Italia
 # le Veneri sono belle
-tagline: a template for creating simple digital exhibits
+tagline: le Veneri dove e quando e in che modo
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-GH is a template for creating small digital collection exhibits on GitHub Pages designed for teaching digital library skills"
+description: "Il soggetto della Venere nel contesto storico artistico nell'Italia preunitaria"
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: Bianca Bartoli, Giulia Vingaretti e Chiara Profili
 
 ##########
 # COLLECTION SETTINGS
