@@ -72,4 +72,4 @@ This license does not include external dependencies included in the `assets/lib`
 
 ## Group Members
 
-Bianca, Giulia, Chiara
+Bianca, Giulia, Chiara.
